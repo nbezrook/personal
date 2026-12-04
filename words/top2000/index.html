@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f3eb"><meta name="description" content="Learn and be tested on the 2,000 most common Russian words: flashcards, multiple-choice and typed quizzes, and spaced repetition that focuses on the words you miss."><title>Top 2,000 Russian Words · Daily Words</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="top2000.css"></head>
+<body><div class="shell">
+<header><a class="brand" href="../"><span class="brand-icon" aria-hidden="true">د<span>я</span></span>daily words<span class="brand-dot">.</span></a><nav class="page-links" aria-label="Main navigation" style="display:flex;gap:18px"><a class="plain" href="../">← Daily vocabulary</a><a class="plain" href="../grammar/">Grammar ↗</a></nav></header>
+<main>
+<section class="t2k-intro"><div class="eyebrow">TOP 2,000 RUSSIAN WORDS</div><h1>Learn them.<br><em>Then be tested.</em></h1><p>The 1,999 most common Russian words, in frequency order. Study a set of 32, then quiz yourself as often as you like — words you miss come back sooner, words you know fade into the background.</p></section>
+<div id="storage-warning" role="status" hidden>Browser storage is unavailable. Your progress will last only for this visit.</div>
+<section class="stats" id="t2k-stats" aria-label="Your progress"></section>
+<section class="workspace"><div class="workspace-top"><div class="tabs" role="tablist" aria-label="Mode"><button role="tab" id="tab-learn" data-view="learn" aria-selected="true">Learn</button><button role="tab" id="tab-test" data-view="test" aria-selected="false">Test</button><button role="tab" id="tab-progress" data-view="progress" aria-selected="false">Progress</button></div><span class="local-badge"><span></span> SAVED ON THIS DEVICE</span></div>
+<div id="app" role="tabpanel" aria-live="polite"></div></section>
+</main>
+<footer><span>daily words. <span class="muted">Word list: “Top 2,000 Russian Words”, compiled and shared freely.</span></span><div><button class="plain" id="restore">Restore backup ↑</button> · <button class="plain" id="export">Export progress ↓</button> · <button class="plain" id="reset">Reset ✕</button></div></footer></div>
+<input id="backup-file" type="file" accept="application/json,.json" hidden><div id="toast" role="status"></div>
+<script type="module" src="app.js"></script></body></html>

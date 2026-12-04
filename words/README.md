@@ -28,7 +28,9 @@ together in this directory. Do not replace the site's root `index.html`.
 Vocabulary data: CC BY-SA 4.0; preserve `SOURCES.md` and its attributions.
 Application code: MIT; see `LICENSE`.
 
-Maintainer checks: `node --test --test-isolation=none words.test.mjs grammar/quiz.test.mjs`.
+The separate Top 2,000 Russian trainer lives in `top2000/` (see its README).
+
+Maintainer checks: `node --test --test-isolation=none words.test.mjs grammar/quiz.test.mjs top2000/engine.test.mjs`.
 To rebuild the bundled snapshot from all four online sources, run
 `node refresh-sources.mjs`. It validates all pools and the independent Swadesh 100
 concept reference before replacing the snapshot.
